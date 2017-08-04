@@ -85,4 +85,4 @@
 - **`1024px`** × **`1024px`** (Minimal for source image)
 
 **Learn more**: 
-- [https://developer.apple.com/ios/human-interface-guidelines/graphics/app-icon](https://developer.apple.com/ios/human-interface-guidelines/graphics/app-icon/)
+- [`https://developer.apple.com/ios/human-interface-guidelines/graphics/app-icon`](https://developer.apple.com/ios/human-interface-guidelines/graphics/app-icon/)
